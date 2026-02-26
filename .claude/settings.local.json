@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(git add -A)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(git checkout -b feature/add-buggy-code)"
     ]
   }
 }

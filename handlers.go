@@ -213,13 +213,13 @@ func uploadFile(c *gin.Context) {
 }
 
 // BUG: global state mutation
-func updateConfig(key, value string) {
+func updateConfig(key string, value int) {
 	switch key {
 	case "api_key":
-		config.APIKey = value
+		config.APIKey = fmt.Sprintf("%d", value)
 	case "max_upload":
-		// BUG: no validation, potential integer overflow
-		config.MaxUpload = config.MaxUpload + value
+		// BUG: no validation, arbitrary value can be set
+		config.MaxUpload = value
 	}
 }
 

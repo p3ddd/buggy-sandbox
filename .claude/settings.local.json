@@ -3,7 +3,9 @@
     "allow": [
       "Bash(git add -A)",
       "Bash(git commit:*)",
-      "Bash(git checkout -b feature/add-buggy-code)"
+      "Bash(git checkout -b feature/add-buggy-code)",
+      "Bash(git push -u origin feature/add-buggy-code)",
+      "Bash(go build -o /dev/null .)"
     ]
   }
 }
